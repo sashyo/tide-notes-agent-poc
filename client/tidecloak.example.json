@@ -1,0 +1,12 @@
+{
+  "_comment": "TEMPLATE. Copy to tidecloak.json and replace with the public client's adapter export (README step 2).",
+  "realm": "REPLACE_WITH_REALM",
+  "auth-server-url": "http://localhost:8080/",
+  "ssl-required": "external",
+  "resource": "browser-login-page",
+  "public-client": true,
+  "confidential-port": 0,
+  "jwk": {
+    "keys": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "outDir": "dist/cjs",
+    "declarationDir": "dist/types",
+    "rootDir": "."
+  },
+  "include": [
+    "src/**/*",
+    "lib/tidecloak.js",
+    "lib/tidecloak-dpop.js"
+  ]
+}

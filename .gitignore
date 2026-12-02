@@ -1,0 +1,18 @@
+server/TideNotes.Server/bin/
+server/TideNotes.Server/obj/
+server/TideNotes.Server/wwwroot/
+server/TideNotes.Server/data/
+data/
+client/node_modules/
+vendor/tidecloak-js/packages/tidecloak-js/node_modules/
+vendor/tidecloak-js/packages/tidecloak-js/dist/
+
+# Asgard enrollment material: CA and backend identity. Private keys must never be committed.
+server/TideNotes.Server/*.key
+server/TideNotes.Server/*.crt
+server/TideNotes.Server/*.pem
+
+# Local realm configuration and runtime data. Copy the *.example files and fill them in.
+server/TideNotes.Server/appsettings.json
+client/tidecloak.json
+server/TideNotes.Server/data/
